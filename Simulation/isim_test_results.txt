@@ -1,0 +1,29 @@
+I2C MASTER CONTROLLER - ISim FUNCTIONAL TEST
+==============================================
+
+Simulation tool: Xilinx ISE ISim (P.20131013)
+Input clock:     25 MHz
+Target SCL:      100 kHz
+Slave address:   0x50 (7-bit)
+Address byte:    0xA0 (address + write bit)
+Data byte:       0xA5
+
+Observed results:
+START detected:       1
+Address transmitted:  A0
+Address ACK:           1
+Data transmitted:     A5
+Data ACK:              1
+STOP detected:         1
+BUSY after completion: 0
+DONE at completion:    1
+DONE pulse check:      PASSED
+
+Overall testbench result: TEST PASSED
+
+Simulation completed at approximately 195.461 us.
+
+Verification scope:
+This is a functional single-byte write smoke test. The testbench ACK model
+uses the DUT's internal FSM state to pull SDA low during ACK slots, so it
+does not constitute independent slave-model or full I2C compliance testing.
