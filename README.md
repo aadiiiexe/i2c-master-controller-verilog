@@ -30,6 +30,7 @@ The included testbench exercises:
 
 - `RTL/i2c_master.v` — I2C master RTL
 - `Testbench/i2c_master_tb.v` — Verilog testbench
+- `Simulation/isim_pass_console.png` — cropped ISim console showing the passing test and Done-pulse check
 - `Simulation/isim_test_results.txt` — recorded ISim test results
 
 ## Simulation
@@ -42,6 +43,8 @@ The design was simulated in Xilinx ISE ISim. The recorded run reported:
 - STOP detected
 - `busy = 0` at completion
 - One-clock-cycle `done` pulse check passed
+
+The console evidence is included at [Simulation/isim_pass_console.png](Simulation/isim_pass_console.png).
 
 To reproduce the simulation:
 
