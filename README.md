@@ -44,7 +44,9 @@ The design was simulated in Xilinx ISE ISim. The recorded run reported:
 - `busy = 0` at completion
 - One-clock-cycle `done` pulse check passed
 
-The console evidence is included at [Simulation/isim_pass_console.png](Simulation/isim_pass_console.png).
+### ISim console evidence
+
+![ISim console showing TEST PASSED and DONE PULSE CHECK PASSED](Simulation/isim_pass_console.png)
 
 To reproduce the simulation:
 
